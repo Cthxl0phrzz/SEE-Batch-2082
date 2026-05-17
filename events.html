@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events Gallery | 2082 Batch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <nav class="navigation">
+      <a href="index.html" class="nav-link">← Back to Dashboard</a>
+      <h1>Events Gallery</h1>
+      <a href="students.html" class="nav-link">Students Gallery →</a>
+    </nav>
+
+    <main class="main-content" id="mainContent">
+      <section class="controls">
+        <div class="control-group">
+          <div>
+            <p class="eyebrow">Batch Events & Memories</p>
+            <h2>2082 Batch Events</h2>
+          </div>
+        </div>
+
+        <div class="filter-row">
+          <label class="search-box">
+            <span>Search Events</span>
+            <input id="searchInput" type="search" placeholder="Search by event name, date..." autocomplete="off">
+          </label>
+
+          <label class="range-box">
+            <span>Filter by Type: 
+              <select id="eventTypeFilter" style="margin-left: 8px; padding: 6px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); color: #fff;">
+                <option value="">All Events</option>
+                <option value="Photo">Photos</option>
+                <option value="Video">Videos</option>
+              </select>
+            </span>
+          </label>
+        </div>
+      </section>
+
+      <section class="cards" id="profileGrid"></section>
+    </main>
+
+    <!-- Event Details Modal -->
+    <div class="modal hidden" id="detailsModal">
+      <div class="modal-panel">
+        <button class="close-btn" onclick="closeDetails()">×</button>
+        <div id="mediaContainer" style="width:100%; margin-bottom:16px; border-radius:12px; overflow:hidden;">
+          <img id="detailsImage" src="" alt="Event" style="width:100%; height:auto; object-fit:cover;">
+          <video id="detailsVideo" style="width:100%; height:auto; display:none;" controls></video>
+        </div>
+        <h2 id="detailsName" style="margin-bottom:8px;"></h2>
+        <p id="detailsType" style="margin-bottom:12px;"></p>
+        <p id="detailsText" style="line-height:1.6;"></p>
+      </div>
+    </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

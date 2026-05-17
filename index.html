@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2082 Batch | SchoolChoun Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <section class="cover-banner" id="coverBanner">
+      <div class="cover-overlay"></div>
+      <div class="cover-content">
+        <div class="cover-text">
+          <p class="eyebrow">2082 Batch Group Photo</p>
+          <h1>Batch of 2082</h1>
+          <p class="cover-sub">Welcome to the official digital platform for the 2082 Batch of SchoolChoun Secondary School.</p>
+        </div>
+      </div>
+      <input id="coverInput" type="file" accept="image/*" style="display:none;">
+      <button class="cover-change-btn" onclick="document.getElementById('coverInput').click()">📷 Change Cover</button>
+    </section>
+
+    <header class="hero" id="hero">
+      <div class="hero-content">
+        <p class="eyebrow">SchoolChoun Secondary School</p>
+        <h1>2082 Batch Digital Profile Platform</h1>
+        <p class="hero-lead">A comprehensive platform showcasing our talented students and dedicated teachers of SEC A. Explore individual profiles, achievements, and memories from our batch.</p>
+        <div class="hero-actions">
+          <a href="students.html" class="btn btn-primary">Students Gallery</a>
+          <a href="teachers.html" class="btn btn-outlined">Teachers Gallery</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-card">
+          <p class="chip">2082 Batch</p>
+          <h2>Students and Teachers of SEC A</h2>
+          <p>Students: <strong id="summaryStudents">0</strong> • Teachers: <strong id="summaryTeachers">0</strong></p>
+          <p class="description">Our batch consists of 42 dedicated students and 7 experienced teachers who have shaped our educational journey. Each member brings unique talents, perspectives, and contributions to our community.</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="description-section">
+        <h2>About Our Class</h2>
+        <div class="description-content">
+          <div class="description-item">
+            <h3>Our Students</h3>
+            <p>The 2082 Batch students are a diverse group of young minds with exceptional academic performance and extracurricular achievements. From science enthusiasts to creative artists, our students demonstrate remarkable talent across various fields. Each student brings unique perspectives and contributes to the vibrant learning environment of SEC A.</p>
+            <p>With an average GPA that reflects their dedication to excellence, our students have consistently shown outstanding performance in their studies while actively participating in school activities, sports, and community service.</p>
+          </div>
+          <div class="description-item">
+            <h3>Our Teachers</h3>
+            <p>Our dedicated faculty members are the backbone of our educational excellence. With years of experience and deep commitment to student development, our teachers go beyond traditional teaching to mentor and guide students in their personal and academic growth.</p>
+            <p>Each teacher brings specialized knowledge in their subject areas while fostering critical thinking, creativity, and character development among students. Their diverse teaching styles and unwavering support create an inspiring learning atmosphere.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-options">
+        <h2>Explore Our Community</h2>
+        <div class="gallery-cards">
+          <a href="students.html" class="gallery-card">
+            <div class="gallery-icon">👥</div>
+            <h3>Students Gallery</h3>
+            <p>Discover the profiles of our 42 talented students, their achievements, and individual stories.</p>
+          </a>
+          <a href="teachers.html" class="gallery-card">
+            <div class="gallery-icon">👨‍🏫</div>
+            <h3>Teachers Gallery</h3>
+            <p>Meet our 7 dedicated teachers who have shaped our educational journey and continue to inspire us.</p>
+          </a>
+          <a href="events.html" class="gallery-card">
+            <div class="gallery-icon">🎉</div>
+            <h3>Events Gallery</h3>
+            <p>Relive memorable moments from our batch events, tours, farewells, and special programs with photos and videos.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

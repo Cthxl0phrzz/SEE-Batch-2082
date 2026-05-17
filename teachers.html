@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teachers Gallery | 2082 Batch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <nav class="navigation">
+      <a href="index.html" class="nav-link">← Back to Dashboard</a>
+      <h1>Teachers Gallery</h1>
+      <a href="students.html" class="nav-link">Students Gallery →</a>
+    </nav>
+
+    <main class="main-content" id="mainContent">
+      <section class="controls">
+        <div class="control-group">
+          <div>
+            <p class="eyebrow">Teachers Directory</p>
+            <h2>2082 Batch Teachers</h2>
+          </div>
+        </div>
+
+        <div class="filter-row">
+          <label class="search-box">
+            <span>Search Teachers</span>
+            <input id="searchInput" type="search" placeholder="Search by name, behavior..." autocomplete="off">
+          </label>
+        </div>
+      </section>
+
+      <section class="cards" id="profileGrid"></section>
+    </main>
+
+    <!-- Profile Details Modal -->
+    <div class="modal hidden" id="detailsModal">
+      <div class="modal-panel">
+        <button class="close-btn" onclick="closeDetails()">×</button>
+        <img id="detailsImage" src="" alt="Profile" style="width:100%; height:200px; object-fit:cover; border-radius:12px; margin-bottom:16px;">
+        <h2 id="detailsName" style="margin-bottom:8px;"></h2>
+        <p id="detailsType" style="margin-bottom:12px;"></p>
+        <p id="detailsText" style="line-height:1.6;"></p>
+      </div>
+    </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
